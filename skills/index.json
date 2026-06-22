@@ -1,0 +1,180 @@
+{
+  "format_version": "1.0",
+  "skills": [
+    {
+      "name": "requirements-discovery",
+      "version": "1.0.0",
+      "category": "specification",
+      "description": "Clarify a software problem before specification.",
+      "path": "skills/requirements-discovery/SKILL.md"
+    },
+    {
+      "name": "use-case-writer",
+      "version": "1.0.0",
+      "category": "specification",
+      "description": "Create stable, testable and traceable use cases.",
+      "path": "skills/use-case-writer/SKILL.md"
+    },
+    {
+      "name": "spec-writer",
+      "version": "1.0.0",
+      "category": "specification",
+      "description": "Write or update an authoritative feature specification.",
+      "path": "skills/spec-writer/SKILL.md"
+    },
+    {
+      "name": "spec-review",
+      "version": "1.0.0",
+      "category": "review",
+      "description": "Review a specification for ambiguity, contradiction and missing behavior.",
+      "path": "skills/spec-review/SKILL.md"
+    },
+    {
+      "name": "change-proposal",
+      "version": "1.0.0",
+      "category": "governance",
+      "description": "Formalize a structural product, contract or architecture change.",
+      "path": "skills/change-proposal/SKILL.md"
+    },
+    {
+      "name": "architecture-proposal",
+      "version": "1.0.0",
+      "category": "architecture",
+      "description": "Design system boundaries, flows, contracts and failure behavior.",
+      "path": "skills/architecture-proposal/SKILL.md"
+    },
+    {
+      "name": "architecture-review",
+      "version": "1.0.0",
+      "category": "review",
+      "description": "Challenge an architecture for coupling, security and operability risks.",
+      "path": "skills/architecture-review/SKILL.md"
+    },
+    {
+      "name": "adr-writer",
+      "version": "1.0.0",
+      "category": "architecture",
+      "description": "Record an accepted architecture decision and its trade-offs.",
+      "path": "skills/adr-writer/SKILL.md"
+    },
+    {
+      "name": "architecture-fitness",
+      "version": "1.0.0",
+      "category": "architecture",
+      "description": "Convert architecture rules into executable checks.",
+      "path": "skills/architecture-fitness/SKILL.md"
+    },
+    {
+      "name": "task-decomposition",
+      "version": "1.0.0",
+      "category": "planning",
+      "description": "Turn approved specs into atomic dependency-ordered tasks.",
+      "path": "skills/task-decomposition/SKILL.md"
+    },
+    {
+      "name": "implementation-plan",
+      "version": "1.0.0",
+      "category": "planning",
+      "description": "Create a living milestone-based plan for a complex task.",
+      "path": "skills/implementation-plan/SKILL.md"
+    },
+    {
+      "name": "plan-review",
+      "version": "1.0.0",
+      "category": "review",
+      "description": "Review a plan for unsafe sequencing, omissions and weak verification.",
+      "path": "skills/plan-review/SKILL.md"
+    },
+    {
+      "name": "implement-task",
+      "version": "1.0.0",
+      "category": "implementation",
+      "description": "Implement one atomic task with tests, verification and reporting.",
+      "path": "skills/implement-task/SKILL.md"
+    },
+    {
+      "name": "test-plan",
+      "version": "1.0.0",
+      "category": "testing",
+      "description": "Design multi-level evidence mapped to use cases and risks.",
+      "path": "skills/test-plan/SKILL.md"
+    },
+    {
+      "name": "test-review",
+      "version": "1.0.0",
+      "category": "review",
+      "description": "Review tests for meaningful evidence and false confidence.",
+      "path": "skills/test-review/SKILL.md"
+    },
+    {
+      "name": "design-review",
+      "version": "1.0.0",
+      "category": "review",
+      "description": "Detect symptom-hiding fixes, hacks and architecture drift.",
+      "path": "skills/design-review/SKILL.md"
+    },
+    {
+      "name": "debug-root-cause",
+      "version": "1.0.0",
+      "category": "implementation",
+      "description": "Diagnose a failure before applying the smallest safe fix.",
+      "path": "skills/debug-root-cause/SKILL.md"
+    },
+    {
+      "name": "e2e-validation",
+      "version": "1.0.0",
+      "category": "testing",
+      "description": "Validate critical use cases through realistic system boundaries.",
+      "path": "skills/e2e-validation/SKILL.md"
+    },
+    {
+      "name": "security-review",
+      "version": "1.0.0",
+      "category": "review",
+      "description": "Review security, privacy, secrets, permissions and abuse risks.",
+      "path": "skills/security-review/SKILL.md"
+    },
+    {
+      "name": "spec-audit",
+      "version": "1.0.0",
+      "category": "audit",
+      "description": "Detect drift between active specs, code, tests and contracts.",
+      "path": "skills/spec-audit/SKILL.md"
+    },
+    {
+      "name": "traceability-audit",
+      "version": "1.0.0",
+      "category": "audit",
+      "description": "Audit links among use cases, decisions, tasks, tests and commits.",
+      "path": "skills/traceability-audit/SKILL.md"
+    },
+    {
+      "name": "docs-sync",
+      "version": "1.0.0",
+      "category": "documentation",
+      "description": "Synchronize specs, contracts and reports after approved changes.",
+      "path": "skills/docs-sync/SKILL.md"
+    },
+    {
+      "name": "commit-review",
+      "version": "1.0.0",
+      "category": "git",
+      "description": "Assess a diff for atomicity, evidence, secrets and commit readiness.",
+      "path": "skills/commit-review/SKILL.md"
+    },
+    {
+      "name": "pull-request-writer",
+      "version": "1.0.0",
+      "category": "git",
+      "description": "Create a traceable pull-request description.",
+      "path": "skills/pull-request-writer/SKILL.md"
+    },
+    {
+      "name": "release-checklist",
+      "version": "1.0.0",
+      "category": "release",
+      "description": "Validate a release, migrations, rollback and observability.",
+      "path": "skills/release-checklist/SKILL.md"
+    }
+  ]
+}

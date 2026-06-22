@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "required": [
+    "skill",
+    "mode"
+  ],
+  "properties": {
+    "skill": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "target": {
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "read-only",
+        "workspace-write"
+      ]
+    },
+    "inputs": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

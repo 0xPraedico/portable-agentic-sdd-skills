@@ -1,0 +1,5 @@
+---
+description: Portable spec-driven software-engineering skills
+alwaysApply: true
+---
+Canonical skills live under `agent-system/skills/`. When a named skill is requested, load its `SKILL.md`, follow it exactly, load only required context, preserve traceability, and never claim unexecuted verification.
