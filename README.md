@@ -2,7 +2,7 @@
 
 A vendor-neutral skill library for industrialized spec-driven agentic software development.
 
-Supported targets: Codex, Claude Code, Cursor, open-source agents and internal enterprise orchestrators.
+Supported targets: Codex, Claude Code, Cursor, open-source agents.
 
 ## Canonical workflow
 
